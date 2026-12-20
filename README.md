@@ -8,5 +8,5 @@ This project is a starting point for a Flutter application.
 
 ## Screenshots
 
-![Demo](screenshots/onlineshopflutter.png)
+![Demo](screenshots/onlineshopflutter.PNG)
 samples, guidance on mobile development, and a full API reference.
